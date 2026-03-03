@@ -187,6 +187,12 @@
 
 <br/>
 
+## 比特币闪电网络
+
+- [SuperScalar：闪电网络通道工厂](https://github.com/8144225309/SuperScalar) - 基于C语言实现的Lightning通道工厂协议，支持N个用户共享一个UTXO，采用MuSig2和Taproot技术，无需软分叉即可使用。
+
+<br/>
+
 ## 其他
 
 |精品游戏|精品文章|
