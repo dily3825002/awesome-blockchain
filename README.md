@@ -119,7 +119,8 @@
 - [云养猫数据分析 ](http://bitgame.pro/user?lang=zh-cn)
 - [可视化的ICO发展历史 ](https://elementus.io/token-sales-history)
 - [区块链相关微信指数 ](http://index.wxadd.com/rank/bitcoin)
-- [区块链相关百度指数](http://index.baidu.com/?tpl=trend&amp;type=0&amp;area=0&amp;time=13&amp;word=%C7%F8%BF%E9%C1%B4%2C%B1%C8%CC%D8%B1%D2%2Cico%2C%D2%D4%CC%AB%B7%BB)
+- [区块链相关百度指数](http://index.baidu.com/?tpl=trend&area=0&time=13&word=%C7%F8%BF%E9%C1%B4%2C%B1%C8%CC%D8%B1%D2%2Cico%2C%D2%D4%CC%AB%B7%BB)
+- [RustChain](https://rustchain.org) - A Proof-of-Antiquity blockchain for vintage hardware (PowerPC, Pentium 4).
 
 <br/>
 
@@ -194,13 +195,13 @@
 |[Solidity在线开发 ](https://ethereum.github.io/browser-solidity/#version=soljson-v0.4.18+commit.9cf6e910.js)|[TED关于区块链的入门科普视频 ](https://weibo.com/tv/v/FzcPgFU1y?fid=1034:01ea26af661b0e4bf56a63f6628fba57)|
 |[ETH养猫游戏 ]( https://www.cryptokitties.co/)|[比特币的基因 ]( https://mp.weixin.qq.com/s?__biz=MzIyNTY0MDM5OQ==&amp;mid=2247483975&amp;idx=1&amp;sn=bc0217c669b4089df132b4d4f2cf3768&amp;chksm=e87de8e7df0a61f1126b772f228891d0c74b98c0d3d181a2ca80e892dfcede11f6fa36d47c89#rd)|
 |[ETH养猫游戏数据分析 ](http://bitgame.pro/user?lang=zh-cn)|[指责比特币挖矿耗电是无理取闹 ](https://mp.weixin.qq.com/s?__biz=MzIyNTY0MDM5OQ==&amp;mid=2247483978&amp;idx=1&amp;sn=a1d7e7e5762ccd8d01bd6f7dcf3cc5ed&amp;chksm=e87de8eadf0a61fc70d45f2939e86566e09e437db62ae2e088150093452d683b8cb8579dd897#rd)|
-|[中本聪骰子 ]( https://www.satoshidice.com/)|[深度剖析共识机制和拜占庭将军问题]( https://mp.weixin.qq.com/s?__biz=MzIyNTY0MDM5OQ==&amp;mid=2247483981&amp;idx=1&amp;sn=60f84950d01d2e57bea2a96c654de664&amp;chksm=e87de8eddf0a61fb4dc387ff21d54de89508707eeaf5116b9e8e9d7b46de4db37a8543a2d32b#rd)|
+|[中本聪骰子 ]( https://www.satoshidice.com/)|[深度剖析共识机制 and 拜占庭将军问题]( https://mp.weixin.qq.com/s?__biz=MzIyNTY0MDM5OQ==&amp;mid=2247483981&amp;idx=1&amp;sn=60f84950d01d2e57bea2a96c654de664&amp;chksm=e87de8eddf0a61fb4dc387ff21d54de89508707eeaf5116b9e8e9d7b46de4db37a8543a2d32b#rd)|
 |[免费获取比特币 ](https://freebitco.in/)|[比特币硬骨头：非对称加密技术 ](https://mp.weixin.qq.com/s?__biz=MzIyNTY0MDM5OQ==&amp;mid=2247483984&amp;idx=1&amp;sn=2eb00844811d010866bc7490dd6ae1d7&amp;chksm=e87de8f0df0a61e603fb4e0d21f77a915c4b847436e295236b9fd7c9e770297c0f93806fceae#rd)|
 |[BTC RPG 游戏]( http://pokebits.com/)|[中心化 VS 去中心化 ]( https://mp.weixin.qq.com/s?__biz=MzIyNTY0MDM5OQ==&amp;mid=2247483987&amp;idx=1&amp;sn=b1f75b2893ddb7822ce7b72b2f59f4c9&amp;chksm=e87de8f3df0a61e5548786cd8496aabec63cef182a7911a92cf78ec9e8799dce858ad2744738#rd)|
 |[BTC虚拟酒吧 ](http://virtualpub.io/)|[比特币的安全问题 ](https://mp.weixin.qq.com/s?__biz=MzIyNTY0MDM5OQ==&amp;mid=2247483990&amp;idx=1&amp;sn=a57e7b04f892da4a97979669c3b63ff4&amp;chksm=e87de8f6df0a61e01a081ef1b4fc03ac24348c4e9b948422f1044e7992e5850bb0c16a6e780f#rd)|
-|[BTC采矿游戏 ]( http://freebtcmine.com/)|[比特币分叉的背景与历史渊源]( https://mp.weixin.qq.com/s?__biz=MzIyNTY0MDM5OQ==&amp;mid=2247483995&amp;idx=1&amp;sn=4c85f4c43c912aef01d12b4e09cd2004&amp;chksm=e87de8fbdf0a61edf350def88a324c575961faab713c23ced5dab68e2af6f881e0e1609c597f#rd)|
+|[BTC采矿游戏 ]( http://freebtcmine.com/)|[比特币分叉的背景 with 历史渊源]( https://mp.weixin.qq.com/s?__biz=MzIyNTY0MDM5OQ==&amp;mid=2247483995&amp;idx=1&amp;sn=4c85f4c43c912aef01d12b4e09cd2004&amp;chksm=e87de8fbdf0a61edf350def88a324c575961faab713c23ced5dab68e2af6f881e0e1609c597f#rd)|
 |[多人 BTC RPG](http://satoshiwars.com/)|[面对比特币分叉,我们要保持独立思考 ](https://mp.weixin.qq.com/s?__biz=MzIyNTY0MDM5OQ==&amp;mid=2247484001&amp;idx=1&amp;sn=b687c0c93474ac89945834298d116c5a&amp;chksm=e87de8c1df0a61d7ba1c7b626a35eac2e54ba0d8b4428c8a6e077d89ce5cc66fea772301ffe7#rd)|
-|[BTC赛车游戏 ]( http://cryptoracers.com/)|[深圳车牌与比特币 ]( https://mp.weixin.qq.com/s?__biz=MzI0NjYzOTQ1OQ==&amp;mid=2247484223&amp;idx=1&amp;sn=7363f47c65ca3a292bf18d13b9847f9f&amp;chksm=e9bd7d33decaf42570d9f1750703fa0aed1a820afe69b868ff7ecc58d5c1e3e26619c620e8be&amp;mpshare=1&amp;scene=1&amp;srcid=1213NIin9Rn4yZdEfzwdm14D#rd)|
+|[BTC赛车游戏 ]( http://cryptoracers.com/)|[深圳车牌 with 比特币 ]( https://mp.weixin.qq.com/s?__biz=MzI0NjYzOTQ1OQ==&amp;mid=2247484223&amp;idx=1&amp;sn=7363f47c65ca3a292bf18d13b9847f9f&amp;chksm=e9bd7d33decaf42570d9f1750703fa0aed1a820afe69b868ff7ecc58d5c1e3e26619c620e8be&amp;mpshare=1&amp;scene=1&amp;srcid=1213NIin9Rn4yZdEfzwdm14D#rd)|
 |[BTC雨伞游戏 ](http://rainpool.io/)|[比特币每天都在刷新我对它的认知 ](https://mp.weixin.qq.com/s?__biz=MzAwNTU2ODQ2Mw==&amp;mid=2651979176&amp;idx=1&amp;sn=5126d668d07c6763fdc66709b69c68a7&amp;chksm=80ffff08b788761ebae3abc498e0d16aefc5f48b94febbe0c660993d17123629c64479acb7b5&amp;mpshare=1&amp;scene=1&amp;srcid=1213XrrxQkDs3ub0oDiX0kGT#rd)|
 |[BTC战争游戏 ]( http://gamefaucet.com/)|[区块链下真正靠谱的落地创业机会](https://mp.weixin.qq.com/s?__biz=MzAwNTU2ODQ2Mw==&amp;mid=2651979182&amp;idx=1&amp;sn=b4e00c32bb508a3ae0580fa1d848ac7d&amp;chksm=80ffff0eb7887618409e70bd3f52466143df8c1d4ae72b50067aa39ed9b1daf6daa5d8c5ba9d&amp;mpshare=1&amp;scene=1&amp;srcid=1213MLeKUna5dkuvEwEYDQxL#rd)|
 |[一键生成分叉币 ](https://forkgen.tech/)|[怎样才能摆脱“韭菜”思维? ](https://mp.weixin.qq.com/s?__biz=MzAxMjMzMDg4OA==&amp;mid=2650539156&amp;idx=1&amp;sn=bda79443e43d17cffc4a2a2d0f14d608&amp;chksm=83bbd673b4cc5f65b275ffbfeab5f15706aafb83331abaa20eed429cf880e265b4b4764ebf6c&amp;mpshare=1&amp;scene=1&amp;srcid=1214FfHNORy7zgYKQGUKGcyx#rd)|
@@ -220,5 +221,5 @@
 </p>
 
 
-如果你有更多信息请发给我
+如果你 have more 信息 please send to me
 邮箱：dily3825002@163.com
